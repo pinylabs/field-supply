@@ -136,7 +136,6 @@
   --spacing-hero: max(var(--spacing-gutter), calc((100vw - var(--container-page)) / 2 + var(--spacing-gutter)));
   --spacing-header: 70px;
   --spacing-badge: 22px;
-  --spacing-face: 54px;
   --spacing-marquee: 300px;
   --spacing-marquee-phone: 190px;
   --spacing-search: 180px;
