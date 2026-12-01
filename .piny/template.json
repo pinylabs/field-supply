@@ -4,5 +4,6 @@
   "line": "A small clothing label's shop, its products, cart and checkout on Shopify",
   "order": 40,
   "thumbnail": ".piny/thumbnail.webp",
-  "preview": ".piny/preview.webp"
+  "preview": ".piny/preview.webp",
+  "demo": "https://field-supply.piny.cloud/"
 }
