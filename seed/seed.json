@@ -423,9 +423,10 @@
 					"excerpt": "The season in five pieces: a coach jacket, three hoodies and a loop sweatpant, worn on the roof and the street.",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1578854955076-970394ef2512?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/coach-jacket.jpg",
 							"alt": "A man in an orange coach jacket and a white cap sitting on the pavement",
-							"filename": "made-for-the-roof.jpg"
+							"filename": "coach-jacket.jpg",
+							"libraryCaption": "Mike Von, Unsplash"
 						}
 					},
 					"content": [
@@ -503,9 +504,10 @@
 					"excerpt": "The season's darkest piece, in three colours, worn from the last light to the late train home.",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1757495404191-e94ed7e70046?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/night-hoodie.jpg",
 							"alt": "Night hoodie, worn",
-							"filename": "night-hoodie.jpg"
+							"filename": "night-hoodie.jpg",
+							"libraryCaption": "Dev Benjamin, Unsplash"
 						}
 					},
 					"content": [
@@ -559,9 +561,10 @@
 					"excerpt": "Clothes that are made to be worn hard start with a heavy cloth. Here is why we use nothing lighter.",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/heavy-hoodie.jpg",
 							"alt": "Heavy hoodie, laid flat",
-							"filename": "heavy-cotton.jpg"
+							"filename": "heavy-hoodie.jpg",
+							"libraryCaption": "Mediamodifier, Unsplash"
 						}
 					},
 					"content": [
@@ -627,9 +630,10 @@
 					"excerpt": "We make each piece in a small run and rarely make it again. The Ordinary tee is this season's proof.",
 					"featured_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1636047250452-6772f6144b3d?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/ordinary-tee.jpg",
 							"alt": "Graphic tee, worn",
-							"filename": "when-its-gone.jpg"
+							"filename": "ordinary-tee.jpg",
+							"libraryCaption": "Muhammad Reza Pahlevi, Unsplash"
 						}
 					},
 					"content": [
@@ -698,16 +702,18 @@
 					"description": "The season's darkest hoodie: heavy cotton, a deep hood and a loose fit.",
 					"image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1757495404191-e94ed7e70046?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/night-hoodie.jpg",
 							"alt": "Night hoodie, worn",
-							"filename": "night-hoodie.jpg"
+							"filename": "night-hoodie.jpg",
+							"libraryCaption": "Dev Benjamin, Unsplash"
 						}
 					},
 					"hover_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/sand-hoodie.jpg",
 							"alt": "A man in a grey hoodie leaning on a wall",
-							"filename": "night-hoodie-2.jpg"
+							"filename": "sand-hoodie.jpg",
+							"libraryCaption": "The Ian, Unsplash"
 						}
 					},
 					"shopify_handle": "night-hoodie"
@@ -729,16 +735,18 @@
 					"description": "Our heaviest hoodie, made to be worn hard and washed often.",
 					"image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/heavy-hoodie.jpg",
 							"alt": "Heavy hoodie, laid flat",
-							"filename": "heavy-hoodie.jpg"
+							"filename": "heavy-hoodie.jpg",
+							"libraryCaption": "Mediamodifier, Unsplash"
 						}
 					},
 					"hover_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1578854955076-970394ef2512?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/coach-jacket.jpg",
 							"alt": "A man in an orange jacket and a white cap sitting on the pavement",
-							"filename": "heavy-hoodie-2.jpg"
+							"filename": "coach-jacket.jpg",
+							"libraryCaption": "Mike Von, Unsplash"
 						}
 					},
 					"shopify_handle": "heavy-hoodie"
@@ -760,16 +768,18 @@
 					"description": "A heavy cotton tee with a print on the back.",
 					"image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1636047250452-6772f6144b3d?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/ordinary-tee.jpg",
 							"alt": "Graphic tee, worn",
-							"filename": "ordinary-tee.jpg"
+							"filename": "ordinary-tee.jpg",
+							"libraryCaption": "Muhammad Reza Pahlevi, Unsplash"
 						}
 					},
 					"hover_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1588117260148-b47818741c74?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/loop-sweatpant.jpg",
 							"alt": "A woman in a grey tee and grey sweatpants sitting on a concrete bench",
-							"filename": "ordinary-tee-2.jpg"
+							"filename": "loop-sweatpant.jpg",
+							"libraryCaption": "Mike Von, Unsplash"
 						}
 					},
 					"shopify_handle": "ordinary-tee"
@@ -791,16 +801,18 @@
 					"description": "A loopback sweatpant in grey marl, cut loose for the roof and the street.",
 					"image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1588117260148-b47818741c74?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/loop-sweatpant.jpg",
 							"alt": "Loop sweatpant, worn on a rooftop",
-							"filename": "loop-sweatpant.jpg"
+							"filename": "loop-sweatpant.jpg",
+							"libraryCaption": "Mike Von, Unsplash"
 						}
 					},
 					"hover_image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1636047250452-6772f6144b3d?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/ordinary-tee.jpg",
 							"alt": "A man in a tee printed with out of the ordinary",
-							"filename": "loop-sweatpant-2.jpg"
+							"filename": "ordinary-tee.jpg",
+							"libraryCaption": "Muhammad Reza Pahlevi, Unsplash"
 						}
 					},
 					"shopify_handle": "loop-sweatpant"
@@ -822,9 +834,10 @@
 					"description": "The Night hoodie's cut in a pale sand colour.",
 					"image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/sand-hoodie.jpg",
 							"alt": "Sand hoodie, worn leaning on a wall",
-							"filename": "sand-hoodie.jpg"
+							"filename": "sand-hoodie.jpg",
+							"libraryCaption": "The Ian, Unsplash"
 						}
 					},
 					"shopify_handle": "sand-hoodie"
@@ -846,9 +859,10 @@
 					"description": "A light coach jacket for the season's cooler nights.",
 					"image": {
 						"$media": {
-							"url": "https://images.unsplash.com/photo-1578854955076-970394ef2512?w=1600&q=80&fm=jpg&fit=max",
+							"url": "https://raw.githubusercontent.com/pinylabs/field-supply/e3d74facaa7f458657ad347ff78f41b777b9654c/seed/media/coach-jacket.jpg",
 							"alt": "A man in an orange coach jacket sitting on the pavement",
-							"filename": "coach-jacket.jpg"
+							"filename": "coach-jacket.jpg",
+							"libraryCaption": "Mike Von, Unsplash"
 						}
 					},
 					"shopify_handle": "coach-jacket"

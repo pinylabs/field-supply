@@ -83,13 +83,14 @@ const paragraphs = String(product.data.description ?? "").split(/\n{2,}/).filter
 				)
 			}
 
-			<div class="grid gap-3.5 text-body leading-copy text-secondary-400" {...product.edit.description}>
-				{paragraphs.map((text) => <p>{text}</p>)}
+			{/* A one-paragraph description is edited in place on its paragraph; a longer one opens the admin. */}
+			<div class="grid gap-3.5 text-body leading-copy text-secondary-400" {...(paragraphs.length > 1 ? product.edit.description : undefined)}>
+				{paragraphs.map((text) => <p {...(paragraphs.length === 1 ? product.edit.description : undefined)}>{text}</p>)}
 			</div>
 
 			<p class="border border-l-3 border-l-primary-300 bg-neutral-700 px-5 py-4.5 text-label leading-copy text-secondary-400 dark:bg-neutral-900">
 				<b class="mb-1 block font-sans text-feature text-secondary-50 uppercase">Checkout on Shopify</b>
-				Sizes, stock and checkout are on our Shopify store{product.data.shopify_handle && <> (product <code class="text-primary-300">{product.data.shopify_handle}</code>)</>}.
+				Sizes, stock and checkout are on our Shopify store{product.data.shopify_handle && <> (product <code class="text-primary-300" {...product.edit.shopify_handle}>{product.data.shopify_handle}</code>)</>}.
 			</p>
 			<p><a class="text-label tracking-label text-secondary-400 uppercase transition-colors duration-200 hover:text-primary-300" href="/products">← All products</a></p>
 		</div>

@@ -1,6 +1,15 @@
 ---
 // The preview home, from its accepted design. The full template is being built by the Pinies;
 // until then this page is the theme's home and the rest of the site is EmDash's own template.
+// Its photos are the site's own copies in seed/media, the same files the seed brings into the media library, drawn
+// through astro:assets at the widths each place needs.
+import { Image } from "astro:assets";
+import coachJacket from "../../seed/media/coach-jacket.jpg";
+import loopSweatpant from "../../seed/media/loop-sweatpant.jpg";
+import heavyHoodie from "../../seed/media/heavy-hoodie.jpg";
+import sandHoodie from "../../seed/media/sand-hoodie.jpg";
+import nightHoodie from "../../seed/media/night-hoodie.jpg";
+import ordinaryTee from "../../seed/media/ordinary-tee.jpg";
 import "../styles/global.css";
 ---
 <!doctype html>
@@ -23,16 +32,16 @@ import "../styles/global.css";
 <section class="hero relative overflow-hidden pt-10">
   <h1 class="relative z-2 px-hero text-hero whitespace-nowrap text-white mix-blend-difference max-md:px-gutter-phone max-md:text-hero-phone max-md:whitespace-normal"><span class="slide" style="--i:0">Made for</span><span class="slide" style="--i:1">the roof.</span></h1>
   <div class="marquee" aria-hidden="true">
-    <figure><img src="https://images.unsplash.com/photo-1578854955076-970394ef2512?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Coach jacket</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1588117260148-b47818741c74?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Loop sweatpant</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Heavy hoodie</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Sand hoodie</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1757495404191-e94ed7e70046?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Night hoodie</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1578854955076-970394ef2512?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Coach jacket</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1588117260148-b47818741c74?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Loop sweatpant</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Heavy hoodie</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Sand hoodie</figcaption></figure>
-    <figure><img src="https://images.unsplash.com/photo-1757495404191-e94ed7e70046?w=900&q=75&auto=format&fit=crop" alt=""><figcaption>Night hoodie</figcaption></figure>
+    <figure><Image src={coachJacket} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Coach jacket</figcaption></figure>
+    <figure><Image src={loopSweatpant} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Loop sweatpant</figcaption></figure>
+    <figure><Image src={heavyHoodie} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Heavy hoodie</figcaption></figure>
+    <figure><Image src={sandHoodie} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Sand hoodie</figcaption></figure>
+    <figure><Image src={nightHoodie} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Night hoodie</figcaption></figure>
+    <figure><Image src={coachJacket} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Coach jacket</figcaption></figure>
+    <figure><Image src={loopSweatpant} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Loop sweatpant</figcaption></figure>
+    <figure><Image src={heavyHoodie} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Heavy hoodie</figcaption></figure>
+    <figure><Image src={sandHoodie} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Sand hoodie</figcaption></figure>
+    <figure><Image src={nightHoodie} widths={[300, 600, 900]} sizes="(max-width: 767px) 190px, 300px" loading="eager" alt="" /><figcaption>Night hoodie</figcaption></figure>
   </div>
   <div class="flex items-end justify-between gap-10 px-hero pt-8.5 pb-14 max-md:flex-col max-md:items-start max-md:px-gutter-phone max-md:pt-6.5 max-md:pb-10"><p class="max-w-copy text-body leading-body text-secondary-400">A small run of heavy cotton, made to be worn hard. Stock, sizes and checkout are Shopify's; the story is told here.</p><a class="button" href="/products">Shop the season</a></div>
 </section>
@@ -40,10 +49,10 @@ import "../styles/global.css";
   <section class="border-t pt-14 pb-18"><div class="wrap">
     <div class="mb-6.5 flex items-baseline justify-between"><h2 class="reveal font-display text-section font-extrabold max-md:text-heading">The season</h2><span class="text-label tracking-label text-secondary-400 uppercase">Prices in AUD · from Shopify</span></div>
     <div class="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4.5">
-      <a class="card reveal" href="/products/night-hoodie"><div class="frame aspect-3/4"><img style="view-transition-name: product-night" src="https://images.unsplash.com/photo-1757495404191-e94ed7e70046?w=900&q=75&auto=format&fit=crop" alt="Night hoodie, worn" loading="lazy"><img src="https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=900&q=75&auto=format&fit=crop" alt="" loading="lazy" class="card-alt"><span class="card-add">Add to cart</span></div><h3 class="mt-3 text-card">Night hoodie</h3><div class="mt-1 flex justify-between text-label text-secondary-400"><span>3 colours</span><b class="font-medium text-secondary-50">$120</b></div></a>
-      <a class="card reveal" href="/products/heavy-hoodie"><div class="frame aspect-3/4"><img src="https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=900&q=75&auto=format&fit=crop" alt="Heavy hoodie, laid flat" loading="lazy"><img src="https://images.unsplash.com/photo-1578854955076-970394ef2512?w=900&q=75&auto=format&fit=crop" alt="" loading="lazy" class="card-alt"><span class="card-add">Add to cart</span></div><h3 class="mt-3 text-card">Heavy hoodie</h3><div class="mt-1 flex justify-between text-label text-secondary-400"><span>2 colours</span><b class="font-medium text-secondary-50">$130</b></div></a>
-      <a class="card reveal" href="/products/ordinary-tee"><div class="frame aspect-3/4"><img src="https://images.unsplash.com/photo-1636047250452-6772f6144b3d?w=900&q=75&auto=format&fit=crop" alt="Graphic tee, worn" loading="lazy"><img src="https://images.unsplash.com/photo-1588117260148-b47818741c74?w=900&q=75&auto=format&fit=crop" alt="" loading="lazy" class="card-alt"><span class="card-add">Add to cart</span></div><h3 class="mt-3 text-card">Ordinary tee</h3><div class="mt-1 flex justify-between text-label text-secondary-400"><span>Back print</span><b class="font-medium text-secondary-50">$55</b></div></a>
-      <a class="card reveal" href="/products/loop-sweatpant"><div class="frame aspect-3/4"><img src="https://images.unsplash.com/photo-1588117260148-b47818741c74?w=900&q=75&auto=format&fit=crop" alt="Loop sweatpant, worn on a rooftop" loading="lazy"><img src="https://images.unsplash.com/photo-1636047250452-6772f6144b3d?w=900&q=75&auto=format&fit=crop" alt="" loading="lazy" class="card-alt"><span class="card-add">Add to cart</span></div><h3 class="mt-3 text-card">Loop sweatpant</h3><div class="mt-1 flex justify-between text-label text-secondary-400"><span>Grey marl</span><b class="font-medium text-secondary-50">$95</b></div></a>
+      <a class="card reveal" href="/products/night-hoodie"><div class="frame aspect-3/4"><Image style="view-transition-name: product-night" src={nightHoodie} widths={[300, 450, 600, 900]} sizes="(max-width: 767px) 50vw, (max-width: 1320px) 25vw, 300px" alt="Night hoodie, worn" loading="lazy" /><Image src={sandHoodie} widths={[300, 450, 600, 900]} sizes="(max-width: 767px) 50vw, (max-width: 1320px) 25vw, 300px" alt="" loading="lazy" class="card-alt" /><span class="card-add">Add to cart</span></div><h3 class="mt-3 text-card">Night hoodie</h3><div class="mt-1 flex justify-between text-label text-secondary-400"><span>3 colours</span><b class="font-medium text-secondary-50">$120</b></div></a>
+      <a class="card reveal" href="/products/heavy-hoodie"><div class="frame aspect-3/4"><Image src={heavyHoodie} widths={[300, 450, 600, 900]} sizes="(max-width: 767px) 50vw, (max-width: 1320px) 25vw, 300px" alt="Heavy hoodie, laid flat" loading="lazy" /><Image src={coachJacket} widths={[300, 450, 600, 900]} sizes="(max-width: 767px) 50vw, (max-width: 1320px) 25vw, 300px" alt="" loading="lazy" class="card-alt" /><span class="card-add">Add to cart</span></div><h3 class="mt-3 text-card">Heavy hoodie</h3><div class="mt-1 flex justify-between text-label text-secondary-400"><span>2 colours</span><b class="font-medium text-secondary-50">$130</b></div></a>
+      <a class="card reveal" href="/products/ordinary-tee"><div class="frame aspect-3/4"><Image src={ordinaryTee} widths={[300, 450, 600, 900]} sizes="(max-width: 767px) 50vw, (max-width: 1320px) 25vw, 300px" alt="Graphic tee, worn" loading="lazy" /><Image src={loopSweatpant} widths={[300, 450, 600, 900]} sizes="(max-width: 767px) 50vw, (max-width: 1320px) 25vw, 300px" alt="" loading="lazy" class="card-alt" /><span class="card-add">Add to cart</span></div><h3 class="mt-3 text-card">Ordinary tee</h3><div class="mt-1 flex justify-between text-label text-secondary-400"><span>Back print</span><b class="font-medium text-secondary-50">$55</b></div></a>
+      <a class="card reveal" href="/products/loop-sweatpant"><div class="frame aspect-3/4"><Image src={loopSweatpant} widths={[300, 450, 600, 900]} sizes="(max-width: 767px) 50vw, (max-width: 1320px) 25vw, 300px" alt="Loop sweatpant, worn on a rooftop" loading="lazy" /><Image src={ordinaryTee} widths={[300, 450, 600, 900]} sizes="(max-width: 767px) 50vw, (max-width: 1320px) 25vw, 300px" alt="" loading="lazy" class="card-alt" /><span class="card-add">Add to cart</span></div><h3 class="mt-3 text-card">Loop sweatpant</h3><div class="mt-1 flex justify-between text-label text-secondary-400"><span>Grey marl</span><b class="font-medium text-secondary-50">$95</b></div></a>
     </div>
   </div></section>
   <section class="border-y"><div class="mx-auto grid max-w-page py-6.5 text-label tracking-label text-secondary-400 uppercase max-md:py-4 md:grid-cols-3"><div class="py-6.5 max-md:py-4"><b class="mb-1 block font-sans text-feature tracking-normal text-secondary-50">Checkout on Shopify</b>Cards, wallets and receipts are Shopify's</div><div class="py-6.5 max-md:py-4"><b class="mb-1 block font-sans text-feature tracking-normal text-secondary-50">Free returns</b>Thirty days, any reason</div><div class="py-6.5 max-md:py-4"><b class="mb-1 block font-sans text-feature tracking-normal text-secondary-50">Made in small runs</b>When it's gone, it's gone</div></div></section>
