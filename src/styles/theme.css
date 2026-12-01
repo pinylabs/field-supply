@@ -151,7 +151,7 @@
   /* Layout tracks. */
   /* The footer: the Pinies and their sentence, then the photo credits. The first track is wide enough for the
      sentence with Piny Studio's mark to stay on one line on a desktop. */
-  --grid-template-columns-footer: 1.6fr 1fr;
+  --grid-template-columns-footer: 2.1fr 1fr;
   --grid-template-columns-product: 1.25fr 1fr;
   --grid-template-columns-article: minmax(0, 1fr) 280px;
 
