@@ -95,7 +95,8 @@ const categories = post.data.terms?.category ?? [];
 			}
 		</article>
 
-		<aside class="grid gap-8.5 lg:sticky lg:top-7">
+		<aside class="grid gap-8.5 lg:sticky lg:top-7" aria-labelledby="more-heading">
+			<h2 id="more-heading" class="sr-only">More from the shop</h2>
 			<WidgetArea name="sidebar" class="grid gap-8.5" />
 		</aside>
 	</div>
