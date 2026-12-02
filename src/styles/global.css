@@ -127,8 +127,6 @@
   .nav-row > a { @apply transition-colors duration-200 hover:text-primary-300; }
   .nav-row > a[aria-current='page'] { @apply text-primary-300; }
 
-  .cart { @apply inline-flex items-center gap-2 rounded-pill border px-3.5 py-2 whitespace-nowrap; }
-  .cart i { @apply inline-grid h-badge min-w-badge place-items-center rounded-pill bg-primary-300 font-semibold text-primary-950 not-italic; }
 
   /* The call to action, lifting under the pointer. */
   .button { @apply bg-primary-300 px-6 py-4 text-small font-semibold tracking-button text-primary-950 uppercase transition-transform duration-250 ease-snap hover:-translate-y-0.5; }
