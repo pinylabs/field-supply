@@ -1,4 +1,5 @@
 ---
+import { Font } from "astro:assets";
 // The preview home, from its accepted design. The full template is being built by the Pinies;
 // until then this page is the theme's home and the rest of the site is EmDash's own template.
 // Its photos are the site's own copies in seed/media, the same files the seed brings into the media library, drawn
@@ -21,8 +22,8 @@ import "../styles/global.css";
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Field Supply — clothes for the roof and the street</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<Font cssVariable="--font-archivo" preload={[{ style: "normal" }]} />
+<Font cssVariable="--font-ibm-plex-mono" />
 </head>
 <body>
 <header class="border-b"><div class="wrap flex flex-wrap items-center justify-between md:h-header md:flex-nowrap">

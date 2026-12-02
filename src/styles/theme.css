@@ -66,11 +66,11 @@
 
   /* Faces. Archivo is the wide face: `font-display` at its widest for the mark and headlines, `font-sans` a
      step narrower for names and small headings. IBM Plex Mono is the body. Keep the Google Fonts link in step. */
-  --font-sans: 'Archivo', system-ui, sans-serif;
+  --font-sans: var(--font-archivo);
   --font-sans--font-variation-settings: "wdth" 112;
-  --font-display: 'Archivo', system-ui, sans-serif;
+  --font-display: var(--font-archivo);
   --font-display--font-variation-settings: "wdth" 125;
-  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-mono: var(--font-ibm-plex-mono);
   --default-font-family: var(--font-mono);
   --default-font-variation-settings: normal;
 
