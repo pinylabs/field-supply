@@ -4,6 +4,12 @@
 
 A dark, wide-type EmDash shop for a small clothing label, its products, cart and checkout from Shopify.
 
+![Field Supply's home page](.piny/preview.webp)
+
+## Demo
+
+The live demo: [field-supply.piny.cloud](https://field-supply.piny.cloud/).
+
 ## Start it
 
 - **In Piny:** pick it in the Templates tab.
