@@ -20,6 +20,10 @@
   @view-transition { navigation: none; }
 }
 
+/* A photo served in two formats sits in a <picture>, which takes no part in the layout: the photo inside it is
+   sized and placed as it would be on its own. */
+picture { display: contents; }
+
 @layer base {
   /* Tailwind's reset gives the page a line height of 1.5; these pages use each face's own. */
   html { @apply leading-normal; }
