@@ -1,4 +1,5 @@
 ---
+import { ClientRouter } from "astro:transitions";
 import { Font } from "astro:assets";
 import { getMenuWithCacheHint, getSiteSettingsWithCacheHint } from "emdash";
 import { EmDashHead, EmDashBodyStart, EmDashBodyEnd } from "emdash/ui";
@@ -72,6 +73,7 @@ const pageCtx = createPublicPageContext({
 		<Font cssVariable="--font-archivo" preload={[{ style: "normal" }]} />
 		<Font cssVariable="--font-ibm-plex-mono" />
 		<EmDashHead page={pageCtx} />
+		<ClientRouter />
 	</head>
 	<body class="flex min-h-screen flex-col">
 		<EmDashBodyStart page={pageCtx} />
@@ -116,7 +118,7 @@ const pageCtx = createPublicPageContext({
   <div class="text-fine leading-fine text-secondary-400 *:underline *:decoration-neutral-500 dark:*:decoration-neutral-600">Photos on Unsplash by <a href="https://unsplash.com/photos/man-wearing-orange-jacket-and-white-hat-sitting-on-pavement-QW9FrzPj70U">Mike Von</a>, <a href="https://unsplash.com/photos/men-wearing-a-grey-hoodie-jacket-leaning-in-a-wall-during-daytime-ZCoqcrWp9GY">The Ian</a>, <a href="https://unsplash.com/photos/young-woman-with-blonde-hair-wearing-a-dark-hoodie-xqhif3j_SAg">Dev Benjamin</a>, <a href="https://unsplash.com/photos/a-man-wearing-a-t-shirt-that-says-out-of-the-ordinary--7oth7kZEo8">Muhammad Reza Pahlevi</a>, <a href="https://unsplash.com/photos/white-hoodie-and-distressed-jeans-kJXGTOY1wLQ">Mediamodifier</a>.</div>
 		</div></footer>
 
-		<script is:inline>
+		<script is:inline data-astro-rerun>
 			// The Pinies' entrance, as on the home: when their row comes into view they play the next of the public
 			// site's four, in order, remembered in this browser. Reduced motion, no storage or no script: they stand there.
 			(() => {
