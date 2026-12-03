@@ -128,7 +128,8 @@ picture { display: contents; }
   /* The header's links: in line beside the mark, and on a phone a row of their own under it that scrolls sideways. */
   .nav-row { @apply flex gap-6.5 whitespace-nowrap max-md:order-last max-md:-mx-gutter-phone max-md:w-screen max-md:overflow-x-auto max-md:px-gutter-phone max-md:pb-4; scrollbar-width: none; }
   .nav-row::-webkit-scrollbar { display: none; }
-  .nav-row > a { @apply transition-colors duration-200 hover:text-primary-300; }
+  /* Each link is a target at least 24 pixels tall; the margin takes back the padding, so the row stands as before. */
+  .nav-row > a { @apply -my-1 py-1 transition-colors duration-200 hover:text-primary-300; }
   .nav-row > a[aria-current='page'] { @apply text-primary-300; }
 
 
