@@ -27,12 +27,12 @@ if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
 			<p class="py-10 text-body leading-body text-secondary-400">No products yet.</p>
 		) : (
 			<ul class="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4.5 lg:grid-cols-4">
-				{products.map((product) => (
+				{products.map((product, index) => (
 					<li class="card reveal">
 						<a href={`/products/${product.id}`}>
 							<div class="frame aspect-3/4" style={`view-transition-name: product-${product.id}`}>
 								{product.data.image && (
-									<div {...product.edit.image}><Image image={product.data.image} /></div>
+									<div {...product.edit.image}><Image image={product.data.image} priority={index === 0} /></div>
 								)}
 								{product.data.hover_image && (
 									<div class="card-alt" {...product.edit.hover_image}><Image image={product.data.hover_image} alt="" /></div>

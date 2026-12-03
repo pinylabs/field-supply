@@ -38,11 +38,11 @@ const postsWithTags = posts.map((post) => ({
 			<p class="py-10 text-body leading-body text-secondary-400">No posts yet.</p>
 		) : (
 			<ul class="grid grid-cols-1 gap-x-4.5 gap-y-8.5 md:grid-cols-2 lg:grid-cols-3">
-				{postsWithTags.map(({ post, tags }) => (
+				{postsWithTags.map(({ post, tags }, index) => (
 					<li class="story reveal grid content-start gap-3">
 						<a href={`/posts/${post.id}`}>
 							{post.data.featured_image && (
-								<div class="frame aspect-4/3" {...post.edit.featured_image}><Image image={post.data.featured_image} /></div>
+								<div class="frame aspect-4/3" {...post.edit.featured_image}><Image image={post.data.featured_image} priority={index === 0} /></div>
 							)}
 							<h2 class="mt-1 text-title leading-heading" {...post.edit.title}>{post.data.title}</h2>
 						</a>
